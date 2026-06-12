@@ -1,8 +1,0 @@
-CREATE TABLE IF NOT EXISTS system_usuarios (
-  id SERIAL PRIMARY KEY,
-  usuario VARCHAR(50) UNIQUE NOT NULL,
-  password VARCHAR(255) NOT NULL,
-  rol VARCHAR(20) DEFAULT 'admin',
-  activo BOOLEAN DEFAULT true,
-  creado_en TIMESTAMP DEFAULT NOW()
-);
